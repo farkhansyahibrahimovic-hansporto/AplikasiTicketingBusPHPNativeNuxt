@@ -1,0 +1,104 @@
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - === START UPLOAD ===
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Method: POST
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Current file: C:\laragon\www\bispro1\backend\public\api\pembayaran\upload.php
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Current dir: C:\laragon\www\bispro1\backend\public\api\pembayaran
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - POST data: {"pesanan_id":"10"}
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - FILES data: ["bukti_pembayaran"]
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Pesanan ID: 10
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - File name: Screenshot 2025-08-17 134756.png
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - File size: 8160
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - File error: 0
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - File tmp: C:\Windows\Temp\phpCA0.tmp
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Detected MIME type: image/png
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Upload directory: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Upload dir exists: YES
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Upload dir is_dir: YES
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Target filename: bukti_10_1766199245.png
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Target filepath: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199245.png
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Temp file exists: YES
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - File moved successfully to: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199245.png
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - File exists after move: YES
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Loading database...
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - DB config path: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../../config/database.php
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - DB config exists: NO
+[20-Dec-2025 02:54:05 UTC] [UPLOAD] 2025-12-20 02:54:05 - Uploaded file deleted due to missing config
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - === START UPLOAD ===
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Method: POST
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Current file: C:\laragon\www\bispro1\backend\public\api\pembayaran\upload.php
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Current dir: C:\laragon\www\bispro1\backend\public\api\pembayaran
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - POST data: {"pesanan_id":"10"}
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - FILES data: ["bukti_pembayaran"]
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Pesanan ID: 10
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - File name: Screenshot 2025-08-17 134756.png
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - File size: 8160
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - File error: 0
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - File tmp: C:\Windows\Temp\phpF165.tmp
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Detected MIME type: image/png
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Upload directory: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Upload dir exists: YES
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Upload dir is_dir: YES
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Target filename: bukti_10_1766199304.png
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Target filepath: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199304.png
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Temp file exists: YES
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - File moved successfully to: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199304.png
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - File exists after move: YES
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Loading database...
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - DB config path: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../config/database.php
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - DB config exists: YES
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Database loaded successfully
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Pembayaran func: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../../functions/pembayaran.php
+[20-Dec-2025 02:55:04 UTC] [UPLOAD] 2025-12-20 02:55:04 - Pesanan func: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../../functions/pesanan.php
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - === START UPLOAD ===
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Method: POST
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Current file: C:\laragon\www\bispro1\backend\public\api\pembayaran\upload.php
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Current dir: C:\laragon\www\bispro1\backend\public\api\pembayaran
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - POST data: {"pesanan_id":"10"}
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - FILES data: ["bukti_pembayaran"]
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Pesanan ID: 10
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - File name: Screenshot 2025-08-17 134756.png
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - File size: 8160
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - File error: 0
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - File tmp: C:\Windows\Temp\php45DF.tmp
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Detected MIME type: image/png
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Upload directory: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Upload dir exists: YES
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Upload dir is_dir: YES
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Target filename: bukti_10_1766199325.png
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Target filepath: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199325.png
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Temp file exists: YES
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - File moved successfully to: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199325.png
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - File exists after move: YES
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Loading database...
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - DB config path: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../config/database.php
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - DB config exists: YES
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Database loaded successfully
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Pembayaran func: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../functions/pembayaran.php
+[20-Dec-2025 02:55:25 UTC] [UPLOAD] 2025-12-20 02:55:25 - Pesanan func: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../functions/pesanan.php
+[20-Dec-2025 02:55:25 UTC] PHP Fatal error:  Cannot redeclare getPembayaranByPesananId() (previously declared in C:\laragon\www\bispro1\backend\functions\pembayaran.php:165) in C:\laragon\www\bispro1\backend\functions\pesanan.php on line 477
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - === START UPLOAD ===
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Method: POST
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Current file: C:\laragon\www\bispro1\backend\public\api\pembayaran\upload.php
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Current dir: C:\laragon\www\bispro1\backend\public\api\pembayaran
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - POST data: {"pesanan_id":"10"}
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - FILES data: ["bukti_pembayaran"]
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Pesanan ID: 10
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - File name: Screenshot 2025-08-17 134756.png
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - File size: 8160
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - File error: 0
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - File tmp: C:\Windows\Temp\phpAA67.tmp
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Detected MIME type: image/png
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Upload directory: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Upload dir exists: YES
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Upload dir is_dir: YES
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Target filename: bukti_10_1766199351.png
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Target filepath: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199351.png
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Temp file exists: YES
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - File moved successfully to: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../uploads/pembayaran/bukti_10_1766199351.png
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - File exists after move: YES
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Loading database...
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - DB config path: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../config/database.php
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - DB config exists: YES
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Database loaded successfully
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Pembayaran func: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../functions/pembayaran.php
+[20-Dec-2025 02:55:51 UTC] [UPLOAD] 2025-12-20 02:55:51 - Pesanan func: C:\laragon\www\bispro1\backend\public\api\pembayaran/../../../functions/pesanan.php
+[20-Dec-2025 02:55:51 UTC] PHP Fatal error:  Cannot redeclare getPembayaranByPesananId() (previously declared in C:\laragon\www\bispro1\backend\functions\pembayaran.php:165) in C:\laragon\www\bispro1\backend\functions\pesanan.php on line 477

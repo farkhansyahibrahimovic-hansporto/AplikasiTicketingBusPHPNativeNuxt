@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Tailwind v4 menggunakan @import bukan @tailwind */
+
+/* Theme customization untuk v4 */
+@theme {
+  /* Anda bisa customize theme di sini jika perlu */
+  /* Contoh:
+  --color-primary: #3b82f6;
+  --font-sans: 'Inter', sans-serif;
+  */
+}
+
+/* Custom utilities jika diperlukan */
+@utility router-link-active {
+  background-color: var(--color-blue-700);
+}
